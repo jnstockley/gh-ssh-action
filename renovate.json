@@ -1,9 +1,9 @@
 {
-  "extends": [
-    "config:recommended",
-    "abandonments:recommended"
-  ],
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "github>jnstockley/devops//renovate/default",
+    "github>jnstockley/devops//renovate/actions"
+  ],
   "assignees": [
     "jnstockley"
   ],
@@ -12,11 +12,15 @@
   ],
   "packageRules": [
     {
-      "matchManagers": ["npm"],
+      "matchManagers": [
+        "npm"
+      ],
       "groupName": "npm dependencies"
     },
     {
-      "matchManagers": ["github-actions"],
+      "matchManagers": [
+        "github-actions"
+      ],
       "groupName": "github actions"
     }
   ]
